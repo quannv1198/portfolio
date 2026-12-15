@@ -536,6 +536,10 @@
     display: none;
   }
 
+  .print-btn {
+    display: none;
+  }
+
   .lang-switch {
     margin-left: 0;
     flex-shrink: 0;
