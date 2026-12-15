@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "name": "Nguyễn Văn Quân",
+    "role": "Full Stack Developer",
+    "tagline": "8+ năm xây dựng sản phẩm web & mobile với React, React Native và Node.js — từ crypto, fintech đến wellness và edtech.",
+    "location": "Hà Nội, Việt Nam",
+    "email": "quannv1198@gmail.com",
+    "phone": "+84 344 893 268",
+    "website": "https://quannv1198.github.io/portfolio",
+    "github": "https://github.com/quannv1198",
+    "linkedin": null
+  },
+  "about": {
+    "paragraphs": [
+      "Full Stack Developer với hơn 8 năm kinh nghiệm xây dựng và đưa các ứng dụng web, mobile vào vận hành thực tế. Chuyên sâu về hệ sinh thái React — ReactJS cho single-page application và React Native cho mobile đa nền tảng — cùng nền tảng backend vững với NodeJS/NestJS và thiết kế RESTful API.",
+      "Có kinh nghiệm xuyên suốt vòng đời phát triển sản phẩm: phân tích yêu cầu, ước lượng, dựng UI và tính năng cốt lõi, thiết kế cơ sở dữ liệu, tích hợp backend, viết unit test và triển khai với Docker/CI/CD trên AWS. Làm việc hiệu quả trong các đội Agile/Scrum 6–10 người và có thể đảm nhận độc lập từng tính năng.",
+      "Chủ động và chú trọng chi tiết, có khả năng tự học tốt; tập trung xây dựng phần mềm ổn định, dễ bảo trì và được kiểm thử kỹ."
+    ],
+    "highlights": [
+      {
+        "label": "Kinh nghiệm",
+        "value": "8+ năm"
+      },
+      {
+        "label": "Vị trí",
+        "value": "Full Stack Developer"
+      },
+      {
+        "label": "Trọng tâm",
+        "value": "Web & Mobile (React)"
+      },
+      {
+        "label": "Ngôn ngữ",
+        "value": "Tiếng Việt, Tiếng Anh"
+      }
+    ]
+  },
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        "ReactJS",
+        "React Native",
+        "NextJS",
+        "VueJS",
+        "TypeScript",
+        "JavaScript/ES6",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        "NodeJS",
+        "NestJS",
+        "PHP",
+        "Thiết kế RESTful API"
+      ]
+    },
+    {
+      "title": "Cơ sở dữ liệu",
+      "skills": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "DevOps & Công cụ",
+      "skills": [
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Heroku",
+        "Git",
+        "Jira",
+        "Agile/Scrum",
+        "Unit Testing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Sotatek",
+      "role": "Full Stack Developer",
+      "period": "5/2020 — Nay",
+      "location": "Hà Nội, Việt Nam",
+      "points": [
+        "Đảm nhận phát triển từ đầu đến cuối nhiều sản phẩm cho khách hàng trong các lĩnh vực fintech, crypto, wellness và edtech, chủ yếu bằng ReactJS, React Native và NodeJS.",
+        "Thiết kế và triển khai RESTful API với NodeJS/NestJS, xây dựng schema PostgreSQL/MongoDB và tích hợp các dịch vụ backend.",
+        "Thiết lập pipeline Docker, CI/CD và triển khai trên AWS; viết unit test để đảm bảo phiên bản phát hành ổn định.",
+        "Làm việc theo Agile/Scrum: phân tích yêu cầu, ước lượng công việc và bàn giao tính năng theo từng sprint."
+      ]
+    },
+    {
+      "company": "Tam Dong Tam JSC",
+      "role": "Full Stack Developer",
+      "period": "3/2019 — 2/2020",
+      "location": "Hà Nội, Việt Nam",
+      "points": [
+        "Xây dựng single-page application responsive với ReactJS, giao diện viết bằng HTML5/CSS3/SCSS.",
+        "Phát triển dịch vụ backend và RESTful web API phục vụ client web và mobile."
+      ]
+    },
+    {
+      "company": "Light Solutions",
+      "role": "Full Stack Developer",
+      "period": "3/2018 — 2/2019",
+      "location": "Hà Nội, Việt Nam",
+      "points": [
+        "Phát triển ứng dụng web bằng PHP và JavaScript, tham gia toàn bộ vòng đời phát triển từ yêu cầu đến triển khai.",
+        "Thiết kế và tối ưu giao diện web với HTML5/CSS3, đảm bảo tương thích đa trình duyệt."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Libertify — AI Risk Management",
+      "description": "Ứng dụng đầu tư và quản lý danh mục tiền mã hóa, dùng AI để giảm thiểu rủi ro đầu tư. Đội 10 người, vai trò React Native Developer: dựng UI mobile, tính năng cốt lõi với RESTful API và unit testing. Backend xây bằng NodeJS và PostgreSQL, triển khai trên AWS với Docker và CI/CD.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "Pacer — The Wellness Super App",
+      "description": "Ứng dụng đồng hành sức khỏe giúp người dùng hình thành thói quen lành mạnh qua hệ sinh thái game hóa. Đội 8 người, vai trò React Native Developer: xây dựng UI đa nền tảng, tích hợp RESTful API và viết unit test. Backend xây bằng NodeJS và PostgreSQL trên AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "KINI — Learn Japanese",
+      "description": "Ứng dụng học tiếng Nhật giao tiếp với các mẫu câu thực tế, phiên âm và âm thanh bản ngữ. Đội 6 người, vai trò React Native & NodeJS Developer: thiết kế cơ sở dữ liệu MongoDB, xây dựng backend API và tích hợp với ứng dụng mobile.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "MongoDB",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "QPARTNER — Nền tảng đối tác QCELLS",
+      "description": "Nền tảng dành cho đối tác của QCELLS: giúp các công ty đối tác tích lũy điểm thưởng từ việc mua pin năng lượng mặt trời, đồng thời hỗ trợ QCELLS đăng bán sản phẩm cho đối tác. Đội 8 người, vai trò React Native & NodeJS Developer: xây dựng backend với NodeJS và Java, frontend với React và React Native, triển khai trên AWS và Heroku.",
+      "tech": [
+        "React",
+        "React Native",
+        "NodeJS",
+        "Java",
+        "PostgreSQL",
+        "AWS",
+        "Heroku"
+      ],
+      "link": null
+    },
+    {
+      "name": "TAOTAO — Crypto Manager",
+      "description": "Ví tiền mã hóa trên di động: nạp và rút tiền vào ví. Đội 6 người, vai trò React Native Developer: triển khai UI ứng dụng, tính năng ví với RESTful API và unit testing. Backend xây bằng NodeJS và PostgreSQL trên AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    }
+  ],
+  "education": [
+    {
+      "school": "T3H System Technology",
+      "degree": "Android Developer (9/10) — PHP Developer (7.5/10)",
+      "period": "",
+      "detail": "Chương trình đào tạo chuyên nghiệp về phát triển mobile (Android) và web (PHP)."
+    }
+  ],
+  "contact": {
+    "heading": "Liên hệ",
+    "message": "Tôi luôn sẵn sàng trao đổi về cơ hội mới và các dự án thú vị. Hãy liên hệ với tôi!",
+    "labels": {
+      "email": "Email",
+      "phone": "Điện thoại",
+      "website": "Website",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "ui": {
+    "nav": {
+      "about": "Giới thiệu",
+      "skills": "Kỹ năng",
+      "experience": "Kinh nghiệm",
+      "projects": "Dự án",
+      "education": "Học vấn",
+      "contact": "Liên hệ"
+    },
+    "exportPdf": "Xuất PDF"
+  }
+}

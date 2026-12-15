@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "name": "Nguyen Van Quan",
+    "role": "Full Stack Developer",
+    "tagline": "8+ years building web & mobile products with React, React Native and Node.js — from crypto & fintech to wellness and edtech.",
+    "location": "Hanoi, Vietnam",
+    "email": "quannv1198@gmail.com",
+    "phone": "+84 344 893 268",
+    "website": "https://quannv1198.github.io/portfolio",
+    "github": "https://github.com/quannv1198",
+    "linkedin": null
+  },
+  "about": {
+    "paragraphs": [
+      "Full Stack Developer with 8+ years of experience building and shipping production web and mobile applications. Specialized in the React ecosystem — ReactJS for single-page applications and React Native for cross-platform mobile — with a solid NodeJS/NestJS backend and RESTful API design.",
+      "Experienced across the full development lifecycle: requirement analysis, estimation, UI and core feature implementation, database design, backend integration, unit testing and deployment with Docker/CI/CD on AWS. Work effectively in Agile/Scrum teams of 6–10 people and can independently own features end to end.",
+      "Proactive and detail-oriented, with strong self-learning skills; focused on building stable, maintainable and well-tested software."
+    ],
+    "highlights": [
+      {
+        "label": "Experience",
+        "value": "8+ years"
+      },
+      {
+        "label": "Position",
+        "value": "Full Stack Developer"
+      },
+      {
+        "label": "Focus",
+        "value": "Web & Mobile (React)"
+      },
+      {
+        "label": "Languages",
+        "value": "Vietnamese, English"
+      }
+    ]
+  },
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        "ReactJS",
+        "React Native",
+        "NextJS",
+        "VueJS",
+        "TypeScript",
+        "JavaScript/ES6",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        "NodeJS",
+        "NestJS",
+        "PHP",
+        "RESTful API design"
+      ]
+    },
+    {
+      "title": "Database",
+      "skills": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "DevOps & Tools",
+      "skills": [
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Heroku",
+        "Git",
+        "Jira",
+        "Agile/Scrum",
+        "Unit Testing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Sotatek",
+      "role": "Full Stack Developer",
+      "period": "May 2020 — Present",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Owned end-to-end development of multiple client products across fintech, crypto, wellness and edtech, primarily using ReactJS, React Native and NodeJS.",
+        "Designed and implemented RESTful APIs with NodeJS/NestJS, built PostgreSQL/MongoDB schemas and integrated backend services.",
+        "Set up Docker, CI/CD and AWS deployment pipelines; wrote unit tests to keep releases stable.",
+        "Collaborated in Agile/Scrum: studied requirements, estimated tasks and delivered features sprint by sprint."
+      ]
+    },
+    {
+      "company": "Tam Dong Tam JSC",
+      "role": "Full Stack Developer",
+      "period": "Mar 2019 — Feb 2020",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Built responsive single-page applications with ReactJS, styled with HTML5/CSS3/SCSS.",
+        "Developed backend services and RESTful web APIs consumed by web and mobile clients."
+      ]
+    },
+    {
+      "company": "Light Solutions",
+      "role": "Full Stack Developer",
+      "period": "Mar 2018 — Feb 2019",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Developed web applications with PHP and JavaScript, participating in the full development lifecycle from requirements to deployment.",
+        "Designed and optimized web page layouts with HTML5/CSS3 for cross-browser compatibility."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Libertify — AI Risk Management",
+      "description": "Crypto investment and portfolio management app that uses AI to minimize investment risks. Team of 10, as React Native Developer: implemented the mobile UI, core features with RESTful APIs, and unit testing. Backend built with NodeJS and PostgreSQL, deployed on AWS with Docker and CI/CD.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "Pacer — The Wellness Super App",
+      "description": "Wellness companion app that helps users build healthy habits through a gamified ecosystem. Team of 8, as React Native Developer: built the cross-platform UI, integrated RESTful APIs and wrote unit tests. Backend built with NodeJS and PostgreSQL on AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "KINI — Learn Japanese",
+      "description": "Japanese communication learning app with practical sentence patterns, phonetic transcriptions and native audio. Team of 6, as React Native & NodeJS Developer: designed the MongoDB database, built backend APIs and integrated them with the mobile app.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "MongoDB",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "QPARTNER — QCELLS Partner Platform",
+      "description": "Partner platform for QCELLS: allows partner companies to accumulate bonus points from solar panel purchases, and helps QCELLS list and sell products to its partners. Team of 8, as React Native & NodeJS Developer: built the backend with NodeJS and Java, the frontend with React and React Native, and deployed on AWS and Heroku.",
+      "tech": [
+        "React",
+        "React Native",
+        "NodeJS",
+        "Java",
+        "PostgreSQL",
+        "AWS",
+        "Heroku"
+      ],
+      "link": null
+    },
+    {
+      "name": "TAOTAO — Crypto Manager",
+      "description": "Mobile crypto wallet for depositing and withdrawing funds. Team of 6, as React Native Developer: implemented the app UI, wallet features with RESTful APIs, and unit testing. Backend built with NodeJS and PostgreSQL on AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    }
+  ],
+  "education": [
+    {
+      "school": "T3H System Technology",
+      "degree": "Android Developer (9/10) — PHP Developer (7.5/10)",
+      "period": "",
+      "detail": "Professional training programs in mobile (Android) and web (PHP) development."
+    }
+  ],
+  "contact": {
+    "heading": "Contact",
+    "message": "I'm always open to discussing new opportunities and interesting projects. Feel free to reach out!",
+    "labels": {
+      "email": "Email",
+      "phone": "Phone",
+      "website": "Website",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "ui": {
+    "nav": {
+      "about": "About",
+      "skills": "Skills",
+      "experience": "Experience",
+      "projects": "Projects",
+      "education": "Education",
+      "contact": "Contact"
+    },
+    "exportPdf": "Export PDF"
+  }
+}
