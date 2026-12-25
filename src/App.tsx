@@ -11,7 +11,6 @@ function App() {
     { id: 'skills', label: t.ui.nav.skills },
     { id: 'experience', label: t.ui.nav.experience },
     { id: 'projects', label: t.ui.nav.projects },
-    { id: 'personal-projects', label: t.ui.nav.personalProjects },
     { id: 'education', label: t.ui.nav.education },
     { id: 'contact', label: t.ui.nav.contact },
   ]

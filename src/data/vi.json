@@ -125,37 +125,12 @@
   ],
   "projects": [
     {
-      "name": "Libertify — AI Risk Management",
-      "description": "Ứng dụng đầu tư và quản lý danh mục tiền mã hóa, dùng AI để giảm thiểu rủi ro đầu tư. Đội 10 người, vai trò React Native Developer: dựng UI mobile, tính năng cốt lõi với RESTful API và unit testing. Backend xây bằng NodeJS và PostgreSQL, triển khai trên AWS với Docker và CI/CD.",
+      "name": "MediConnect — Nền tảng kết nối bệnh nhân và bác sĩ",
+      "description": "Ứng dụng y tế kết nối 3 phía: bệnh nhân — bác sĩ/điều dưỡng — bệnh viện. Bác sĩ đăng ký và liên kết với các bệnh viện nơi mình công tác, hiển thị hồ sơ nghề nghiệp gồm kinh nghiệm và chứng chỉ hành nghề. Bệnh nhân đăng bài đặt lịch khám, bác sĩ vào nhận lịch; bệnh nhân có thể tìm kiếm bệnh viện, xem hồ sơ và đánh giá bác sĩ. Bác sĩ xem hồ sơ bệnh nhân và thông tin sức khỏe trước buổi khám. Vai trò Full Stack Developer: xây dựng ứng dụng mobile bằng React Native và hệ thống backend API bằng NestJS với PostgreSQL.",
       "tech": [
         "React Native",
-        "NodeJS",
+        "NestJS",
         "PostgreSQL",
-        "Docker",
-        "AWS"
-      ],
-      "link": null
-    },
-    {
-      "name": "Pacer — The Wellness Super App",
-      "description": "Ứng dụng đồng hành sức khỏe giúp người dùng hình thành thói quen lành mạnh qua hệ sinh thái game hóa. Đội 8 người, vai trò React Native Developer: xây dựng UI đa nền tảng, tích hợp RESTful API và viết unit test. Backend xây bằng NodeJS và PostgreSQL trên AWS.",
-      "tech": [
-        "React Native",
-        "NodeJS",
-        "PostgreSQL",
-        "Docker",
-        "CI/CD",
-        "AWS"
-      ],
-      "link": null
-    },
-    {
-      "name": "KINI — Learn Japanese",
-      "description": "Ứng dụng học tiếng Nhật giao tiếp với các mẫu câu thực tế, phiên âm và âm thanh bản ngữ. Đội 6 người, vai trò React Native & NodeJS Developer: thiết kế cơ sở dữ liệu MongoDB, xây dựng backend API và tích hợp với ứng dụng mobile.",
-      "tech": [
-        "React Native",
-        "NodeJS",
-        "MongoDB",
         "Docker",
         "CI/CD",
         "AWS"
@@ -177,12 +152,37 @@
       "link": null
     },
     {
-      "name": "MediConnect — Nền tảng kết nối bệnh nhân và bác sĩ",
-      "description": "Ứng dụng y tế kết nối 3 phía: bệnh nhân — bác sĩ/điều dưỡng — bệnh viện. Bác sĩ đăng ký và liên kết với các bệnh viện nơi mình công tác, hiển thị hồ sơ nghề nghiệp gồm kinh nghiệm và chứng chỉ hành nghề. Bệnh nhân đăng bài đặt lịch khám, bác sĩ vào nhận lịch; bệnh nhân có thể tìm kiếm bệnh viện, xem hồ sơ và đánh giá bác sĩ. Bác sĩ xem hồ sơ bệnh nhân và thông tin sức khỏe trước buổi khám. Vai trò Full Stack Developer: xây dựng ứng dụng mobile bằng React Native và hệ thống backend API bằng NestJS với PostgreSQL.",
+      "name": "Libertify — Quản lý rủi ro đầu tư bằng AI",
+      "description": "Ứng dụng đầu tư và quản lý danh mục tiền mã hóa, dùng AI để giảm thiểu rủi ro đầu tư. Đội 10 người, vai trò React Native Developer: dựng UI mobile, tính năng cốt lõi với RESTful API và unit testing. Backend xây bằng NodeJS và PostgreSQL, triển khai trên AWS với Docker và CI/CD.",
       "tech": [
         "React Native",
-        "NestJS",
+        "NodeJS",
         "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "Pacer — Ứng dụng đồng hành sức khỏe",
+      "description": "Ứng dụng đồng hành sức khỏe giúp người dùng hình thành thói quen lành mạnh qua hệ sinh thái game hóa. Đội 8 người, vai trò React Native Developer: xây dựng UI đa nền tảng, tích hợp RESTful API và viết unit test. Backend xây bằng NodeJS và PostgreSQL trên AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null
+    },
+    {
+      "name": "KINI — Học tiếng Nhật",
+      "description": "Ứng dụng học tiếng Nhật giao tiếp với các mẫu câu thực tế, phiên âm và âm thanh bản ngữ. Đội 6 người, vai trò React Native & NodeJS Developer: thiết kế cơ sở dữ liệu MongoDB, xây dựng backend API và tích hợp với ứng dụng mobile.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "MongoDB",
         "Docker",
         "CI/CD",
         "AWS"
@@ -194,18 +194,38 @@
     {
       "name": "DreamLand Cozy Farm — Game nông trại online",
       "description": "Game nông trại chơi cùng bạn bè trên web & mobile, đã đạt hơn 5.000 lượt tải trên Google Play. Người chơi cùng nhau vào một thế giới 3D, trồng trọt, câu cá, buôn bán, kết bạn và chat trực tiếp với nhau. Thách thức lớn nhất là đồng bộ hành động của nhiều người chơi cùng lúc trong thế giới 3D — giải quyết bằng kiến trúc server realtime (Socket.IO) và xử lý dữ liệu game trên server để chống gian lận.",
-      "tech": ["React", "Three.js", "Socket.IO", "NodeJS", "MongoDB", "Firebase", "React Native"],
+      "tech": [
+        "React",
+        "Three.js",
+        "Socket.IO",
+        "NodeJS",
+        "MongoDB",
+        "Firebase",
+        "React Native"
+      ],
       "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
     },
     {
       "name": "FireBox — Tạo video bằng AI",
       "description": "Ứng dụng biến một câu mô tả thành video hoàn chỉnh: người dùng gõ ý tưởng, AI tự viết kịch bản, tự đọc lời thoại bằng giọng người thật, tự thêm phụ đề và xuất video dọc 9:16 sẵn sàng đăng TikTok/Shorts. Toàn bộ quy trình AI (kịch bản → giọng đọc → phụ đề → render video) được xây dựng từ đầu, kèm hệ thống cộng đồng như một 'TikTok thu nhỏ': xem, thích, báo cáo video và hệ thống tín dụng dùng để tạo video. Đã phát hành trên Google Play.",
-      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, STT)", "Render video"],      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
+      "tech": [
+        "React",
+        "React Native",
+        "Cloudflare",
+        "AI (LLM, TTS, STT)",
+        "Render video"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
     },
     {
       "name": "NetTruyenFull — Truyện tranh AI",
       "description": "Ứng dụng đọc truyện tranh mà nội dung do AI tự sáng tác: AI viết ý tưởng truyện, tạo nhân vật, chia chương, viết lời thoại và tự vẽ tranh minh họa cho từng cảnh. Quy trình AI tạo nội dung được thiết kế từ đầu, cùng hệ thống sinh ảnh có watermark và giao diện đọc tối ưu cho điện thoại (chế độ tối, lưu tiến độ đọc, điều hướng chương). Đã phát hành trên Google Play.",
-      "tech": ["React", "React Native", "Cloudflare", "AI sinh ảnh & văn bản"],
+      "tech": [
+        "React",
+        "React Native",
+        "Cloudflare",
+        "AI sinh ảnh & văn bản"
+      ],
       "link": "https://play.google.com/store/apps/details?id=com.nettruyen.ai"
     }
   ],

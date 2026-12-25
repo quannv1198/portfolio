@@ -1,6 +1,6 @@
 .container {
   width: 100%;
-  max-width: 960px;
+  max-width: 1160px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -411,6 +411,10 @@
 .project-link {
   font-size: 0.87rem;
   font-weight: 600;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* ---------- Education ---------- */
