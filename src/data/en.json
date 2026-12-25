@@ -2,7 +2,7 @@
   "profile": {
     "name": "Nguyen Van Quan",
     "role": "Full Stack Developer",
-    "tagline": "8+ years building web & mobile products with React, React Native and Node.js — from crypto & fintech to wellness and edtech.",
+    "tagline": "8+ years building web & mobile products with React, React Native and Node.js — from crypto & fintech to wellness, edtech and personal products.",
     "location": "Hanoi, Vietnam",
     "email": "quannv1198@gmail.com",
     "phone": "+84 344 893 268",
@@ -12,9 +12,8 @@
   },
   "about": {
     "paragraphs": [
-      "Full Stack Developer with 8+ years of experience building and shipping production web and mobile applications. Specialized in the React ecosystem — ReactJS for single-page applications and React Native for cross-platform mobile — with a solid NodeJS/NestJS backend and RESTful API design.",
-      "Experienced across the full development lifecycle: requirement analysis, estimation, UI and core feature implementation, database design, backend integration, unit testing and deployment with Docker/CI/CD on AWS. Work effectively in Agile/Scrum teams of 6–10 people and can independently own features end to end.",
-      "Proactive and detail-oriented, with strong self-learning skills; focused on building stable, maintainable and well-tested software."
+      "Full Stack Developer with 8+ years of experience shipping production web and mobile applications. Specialized in the React ecosystem — ReactJS for web and React Native for cross-platform mobile — with a solid backend foundation in NodeJS/NestJS and RESTful API design.",
+      "Experienced across the full development lifecycle: requirement analysis, system and database design, UI implementation, backend integration, unit testing, and deployment with Docker/CI/CD on AWS and Cloudflare. Equally effective in Agile/Scrum teams of 6–10 people and working independently on a product end to end."
     ],
     "highlights": [
       {
@@ -42,7 +41,7 @@
         "ReactJS",
         "React Native",
         "NextJS",
-        "VueJS",
+        "Three.js",
         "TypeScript",
         "JavaScript/ES6",
         "HTML/CSS"
@@ -53,16 +52,20 @@
       "skills": [
         "NodeJS",
         "NestJS",
-        "PHP",
+        "Hono",
+        "Express",
+        "Socket.IO",
         "RESTful API design"
       ]
     },
     {
-      "title": "Database",
+      "title": "Database & Cloud",
       "skills": [
         "PostgreSQL",
         "MongoDB",
-        "MySQL"
+        "MySQL",
+        "Cloudflare Workers",
+        "Firebase"
       ]
     },
     {
@@ -71,11 +74,18 @@
         "Docker",
         "CI/CD",
         "AWS",
-        "Heroku",
         "Git",
         "Jira",
         "Agile/Scrum",
         "Unit Testing"
+      ]
+    },
+    {
+      "title": "AI",
+      "skills": [
+        "LLM integration",
+        "TTS (Text-to-Speech)",
+        "Speech-to-Text"
       ]
     }
   ],
@@ -184,13 +194,13 @@
     {
       "name": "DreamLand Cozy Farm — Online Farming Game",
       "description": "A farming game where players build their farm and play together, 5,000+ downloads on Google Play. Players enter a shared 3D world in real time — planting, fishing, trading, adding friends and chatting live. The biggest challenge was keeping multiple players' actions in sync in a 3D world; solved with a realtime server architecture (Socket.IO) and server-side game logic to prevent cheating.",
-      "tech": ["React", "Three.js (3D)", "Socket.IO (realtime)", "NodeJS", "MongoDB", "Firebase", "React Native"],
+      "tech": ["React", "Three.js", "Socket.IO", "NodeJS", "MongoDB", "Firebase", "React Native"],
       "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
     },
     {
       "name": "FireBox — AI Video Studio",
       "description": "An app that turns a single sentence into a finished video: the user types an idea, and AI writes the script, adds a natural voice-over, generates synced subtitles and exports a vertical 9:16 video ready for TikTok/Shorts. The entire AI pipeline (script → voice → subtitles → video rendering) was built from scratch, plus a mini-TikTok community: browse, like and report videos, and a credit system to create them. Published on Google Play.",
-      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, Whisper)", "Video rendering"],
+      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, STT)", "Video rendering"],
       "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
     },
     {

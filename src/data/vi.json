@@ -2,7 +2,7 @@
   "profile": {
     "name": "Nguyễn Văn Quân",
     "role": "Full Stack Developer",
-    "tagline": "8+ năm xây dựng sản phẩm web & mobile với React, React Native và Node.js — từ crypto, fintech đến wellness và edtech.",
+    "tagline": "8+ năm xây dựng sản phẩm web & mobile với React, React Native và Node.js — từ crypto, fintech đến wellness, edtech và các sản phẩm cá nhân.",
     "location": "Hà Nội, Việt Nam",
     "email": "quannv1198@gmail.com",
     "phone": "+84 344 893 268",
@@ -12,9 +12,8 @@
   },
   "about": {
     "paragraphs": [
-      "Full Stack Developer với hơn 8 năm kinh nghiệm xây dựng và đưa các ứng dụng web, mobile vào vận hành thực tế. Chuyên sâu về hệ sinh thái React — ReactJS cho single-page application và React Native cho mobile đa nền tảng — cùng nền tảng backend vững với NodeJS/NestJS và thiết kế RESTful API.",
-      "Có kinh nghiệm xuyên suốt vòng đời phát triển sản phẩm: phân tích yêu cầu, ước lượng, dựng UI và tính năng cốt lõi, thiết kế cơ sở dữ liệu, tích hợp backend, viết unit test và triển khai với Docker/CI/CD trên AWS. Làm việc hiệu quả trong các đội Agile/Scrum 6–10 người và có thể đảm nhận độc lập từng tính năng.",
-      "Chủ động và chú trọng chi tiết, có khả năng tự học tốt; tập trung xây dựng phần mềm ổn định, dễ bảo trì và được kiểm thử kỹ."
+      "Full Stack Developer với hơn 8 năm kinh nghiệm đưa các ứng dụng web, mobile vào vận hành thực tế. Chuyên sâu hệ sinh thái React — ReactJS cho web và React Native cho mobile đa nền tảng — cùng backend vững với NodeJS/NestJS và thiết kế RESTful API.",
+      "Có kinh nghiệm xuyên suốt vòng đời phát triển: phân tích yêu cầu, thiết kế hệ thống và cơ sở dữ liệu, dựng UI, tích hợp backend, viết unit test, triển khai Docker/CI/CD trên AWS và Cloudflare. Làm tốt cả teamwork Agile/Scrum 6–10 người lẫn làm việc độc lập từ đầu đến cuối một sản phẩm."
     ],
     "highlights": [
       {
@@ -42,7 +41,7 @@
         "ReactJS",
         "React Native",
         "NextJS",
-        "VueJS",
+        "Three.js",
         "TypeScript",
         "JavaScript/ES6",
         "HTML/CSS"
@@ -53,16 +52,20 @@
       "skills": [
         "NodeJS",
         "NestJS",
-        "PHP",
+        "Hono",
+        "Express",
+        "Socket.IO",
         "Thiết kế RESTful API"
       ]
     },
     {
-      "title": "Cơ sở dữ liệu",
+      "title": "Cơ sở dữ liệu & Cloud",
       "skills": [
         "PostgreSQL",
         "MongoDB",
-        "MySQL"
+        "MySQL",
+        "Cloudflare Workers",
+        "Firebase"
       ]
     },
     {
@@ -71,11 +74,18 @@
         "Docker",
         "CI/CD",
         "AWS",
-        "Heroku",
         "Git",
         "Jira",
         "Agile/Scrum",
         "Unit Testing"
+      ]
+    },
+    {
+      "title": "AI",
+      "skills": [
+        "Tích hợp LLM",
+        "TTS (Chuyển văn bản thành giọng nói)",
+        "STT (Chuyển giọng nói thành văn bản)"
       ]
     }
   ],
@@ -184,14 +194,13 @@
     {
       "name": "DreamLand Cozy Farm — Game nông trại online",
       "description": "Game nông trại chơi cùng bạn bè trên web & mobile, đã đạt hơn 5.000 lượt tải trên Google Play. Người chơi cùng nhau vào một thế giới 3D, trồng trọt, câu cá, buôn bán, kết bạn và chat trực tiếp với nhau. Thách thức lớn nhất là đồng bộ hành động của nhiều người chơi cùng lúc trong thế giới 3D — giải quyết bằng kiến trúc server realtime (Socket.IO) và xử lý dữ liệu game trên server để chống gian lận.",
-      "tech": ["React", "Three.js (3D)", "Socket.IO (realtime)", "NodeJS", "MongoDB", "Firebase", "React Native"],
+      "tech": ["React", "Three.js", "Socket.IO", "NodeJS", "MongoDB", "Firebase", "React Native"],
       "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
     },
     {
       "name": "FireBox — Tạo video bằng AI",
       "description": "Ứng dụng biến một câu mô tả thành video hoàn chỉnh: người dùng gõ ý tưởng, AI tự viết kịch bản, tự đọc lời thoại bằng giọng người thật, tự thêm phụ đề và xuất video dọc 9:16 sẵn sàng đăng TikTok/Shorts. Toàn bộ quy trình AI (kịch bản → giọng đọc → phụ đề → render video) được xây dựng từ đầu, kèm hệ thống cộng đồng như một 'TikTok thu nhỏ': xem, thích, báo cáo video và hệ thống tín dụng dùng để tạo video. Đã phát hành trên Google Play.",
-      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, Whisper)", "Render video"],
-      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
+      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, STT)", "Render video"],      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
     },
     {
       "name": "NetTruyenFull — Truyện tranh AI",
