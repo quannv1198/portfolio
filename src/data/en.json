@@ -126,7 +126,7 @@
   "projects": [
     {
       "name": "MediConnect — Patient–Doctor Connection Platform",
-      "description": "Healthcare app connecting three sides: patients — doctors/nurses — hospitals. Doctors register and link with the hospitals they work at, showcasing their professional profile including experience and practice certificates. Patients post appointment booking requests that doctors can accept; patients can also search for hospitals and view doctor profiles and reviews. Doctors review patient profiles and health information before consultations. Role: Full Stack Developer — built the mobile app with React Native and the backend API with NestJS and PostgreSQL.",
+      "description": "Healthcare app connecting three sides: patients — doctors/nurses — hospitals. Doctors link with hospitals and showcase their profile (experience, certificates). Patients post booking requests that doctors accept; includes hospital search, doctor profiles and patient health records before consultations. Role: Full Stack Developer.",
       "tech": [
         "React Native",
         "NestJS",
