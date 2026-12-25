@@ -180,6 +180,26 @@
       "link": null
     }
   ],
+  "personalProjects": [
+    {
+      "name": "DreamLand Cozy Farm — Game nông trại online",
+      "description": "Game nông trại chơi cùng bạn bè trên web & mobile, đã đạt hơn 5.000 lượt tải trên Google Play. Người chơi cùng nhau vào một thế giới 3D, trồng trọt, câu cá, buôn bán, kết bạn và chat trực tiếp với nhau. Thách thức lớn nhất là đồng bộ hành động của nhiều người chơi cùng lúc trong thế giới 3D — giải quyết bằng kiến trúc server realtime (Socket.IO) và xử lý dữ liệu game trên server để chống gian lận.",
+      "tech": ["React", "Three.js (3D)", "Socket.IO (realtime)", "NodeJS", "MongoDB", "Firebase", "React Native"],
+      "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
+    },
+    {
+      "name": "FireBox — Tạo video bằng AI",
+      "description": "Ứng dụng biến một câu mô tả thành video hoàn chỉnh: người dùng gõ ý tưởng, AI tự viết kịch bản, tự đọc lời thoại bằng giọng người thật, tự thêm phụ đề và xuất video dọc 9:16 sẵn sàng đăng TikTok/Shorts. Toàn bộ quy trình AI (kịch bản → giọng đọc → phụ đề → render video) được xây dựng từ đầu, kèm hệ thống cộng đồng như một 'TikTok thu nhỏ': xem, thích, báo cáo video và hệ thống tín dụng dùng để tạo video. Đã phát hành trên Google Play.",
+      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, Whisper)", "Render video"],
+      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
+    },
+    {
+      "name": "NetTruyenFull — Truyện tranh AI",
+      "description": "Ứng dụng đọc truyện tranh mà nội dung do AI tự sáng tác: AI viết ý tưởng truyện, tạo nhân vật, chia chương, viết lời thoại và tự vẽ tranh minh họa cho từng cảnh. Quy trình AI tạo nội dung được thiết kế từ đầu, cùng hệ thống sinh ảnh có watermark và giao diện đọc tối ưu cho điện thoại (chế độ tối, lưu tiến độ đọc, điều hướng chương). Đã phát hành trên Google Play.",
+      "tech": ["React", "React Native", "Cloudflare", "AI sinh ảnh & văn bản"],
+      "link": "https://play.google.com/store/apps/details?id=com.nettruyen.ai"
+    }
+  ],
   "education": [
     {
       "school": "T3H System Technology",
@@ -205,9 +225,11 @@
       "skills": "Kỹ năng",
       "experience": "Kinh nghiệm",
       "projects": "Dự án",
+      "personalProjects": "Dự án cá nhân",
       "education": "Học vấn",
       "contact": "Liên hệ"
     },
-    "exportPdf": "Xuất PDF"
+    "exportPdf": "Xuất PDF",
+    "personalProjectsNote": "Các sản phẩm cá nhân đã tự phát triển và phát hành lên Google Play."
   }
 }

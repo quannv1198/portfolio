@@ -11,6 +11,7 @@ function App() {
     { id: 'skills', label: t.ui.nav.skills },
     { id: 'experience', label: t.ui.nav.experience },
     { id: 'projects', label: t.ui.nav.projects },
+    { id: 'personal-projects', label: t.ui.nav.personalProjects },
     { id: 'education', label: t.ui.nav.education },
     { id: 'contact', label: t.ui.nav.contact },
   ]
@@ -118,6 +119,36 @@ function App() {
           <h2 className="section-title">{t.ui.nav.projects}</h2>
           <div className="projects-grid">
             {t.projects.map((project) => (
+              <article className="project-card" key={project.name}>
+                <h3 className="project-name">{project.name}</h3>
+                <p className="project-desc">{project.description}</p>
+                <div className="project-tech">
+                  {project.tech.map((tech) => (
+                    <span className="tag" key={tech}>
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+                {project.link && (
+                  <a
+                    className="project-link print-url"
+                    href={project.link as string}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {String(project.link).replace(/^https?:\/\//, '')}
+                  </a>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="personal-projects" className="section container">
+          <h2 className="section-title">{t.ui.nav.personalProjects}</h2>
+          <p className="contact-message">{t.ui.personalProjectsNote}</p>
+          <div className="projects-grid">
+            {t.personalProjects.map((project) => (
               <article className="project-card" key={project.name}>
                 <h3 className="project-name">{project.name}</h3>
                 <p className="project-desc">{project.description}</p>

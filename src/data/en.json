@@ -180,6 +180,26 @@
       "link": null
     }
   ],
+  "personalProjects": [
+    {
+      "name": "DreamLand Cozy Farm — Online Farming Game",
+      "description": "A farming game where players build their farm and play together, 5,000+ downloads on Google Play. Players enter a shared 3D world in real time — planting, fishing, trading, adding friends and chatting live. The biggest challenge was keeping multiple players' actions in sync in a 3D world; solved with a realtime server architecture (Socket.IO) and server-side game logic to prevent cheating.",
+      "tech": ["React", "Three.js (3D)", "Socket.IO (realtime)", "NodeJS", "MongoDB", "Firebase", "React Native"],
+      "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
+    },
+    {
+      "name": "FireBox — AI Video Studio",
+      "description": "An app that turns a single sentence into a finished video: the user types an idea, and AI writes the script, adds a natural voice-over, generates synced subtitles and exports a vertical 9:16 video ready for TikTok/Shorts. The entire AI pipeline (script → voice → subtitles → video rendering) was built from scratch, plus a mini-TikTok community: browse, like and report videos, and a credit system to create them. Published on Google Play.",
+      "tech": ["React", "React Native", "Cloudflare", "AI (LLM, TTS, Whisper)", "Video rendering"],
+      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
+    },
+    {
+      "name": "NetTruyenFull — AI Comics",
+      "description": "A comic reading app where the content is created by AI: AI invents story ideas, creates characters, splits chapters, writes dialogue and draws an illustration for every scene. The AI content pipeline was designed from scratch, along with an image generation system with watermarking and a mobile-optimized reading experience (dark mode, bookmarks, chapter navigation). Published on Google Play.",
+      "tech": ["React", "React Native", "Cloudflare", "AI text & image generation"],
+      "link": "https://play.google.com/store/apps/details?id=com.nettruyen.ai"
+    }
+  ],
   "education": [
     {
       "school": "T3H System Technology",
@@ -205,9 +225,11 @@
       "skills": "Skills",
       "experience": "Experience",
       "projects": "Projects",
+      "personalProjects": "Personal Projects",
       "education": "Education",
       "contact": "Contact"
     },
-    "exportPdf": "Export PDF"
+    "exportPdf": "Export PDF",
+    "personalProjectsNote": "Personal products developed and published on Google Play."
   }
 }
