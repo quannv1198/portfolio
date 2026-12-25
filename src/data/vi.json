@@ -167,11 +167,11 @@
       "link": null
     },
     {
-      "name": "TAOTAO — Crypto Manager",
-      "description": "Ví tiền mã hóa trên di động: nạp và rút tiền vào ví. Đội 6 người, vai trò React Native Developer: triển khai UI ứng dụng, tính năng ví với RESTful API và unit testing. Backend xây bằng NodeJS và PostgreSQL trên AWS.",
+      "name": "MediConnect — Nền tảng kết nối bệnh nhân và bác sĩ",
+      "description": "Ứng dụng y tế kết nối 3 phía: bệnh nhân — bác sĩ/điều dưỡng — bệnh viện. Bác sĩ đăng ký và liên kết với các bệnh viện nơi mình công tác, hiển thị hồ sơ nghề nghiệp gồm kinh nghiệm và chứng chỉ hành nghề. Bệnh nhân đăng bài đặt lịch khám, bác sĩ vào nhận lịch; bệnh nhân có thể tìm kiếm bệnh viện, xem hồ sơ và đánh giá bác sĩ. Bác sĩ xem hồ sơ bệnh nhân và thông tin sức khỏe trước buổi khám. Vai trò Full Stack Developer: xây dựng ứng dụng mobile bằng React Native và hệ thống backend API bằng NestJS với PostgreSQL.",
       "tech": [
         "React Native",
-        "NodeJS",
+        "NestJS",
         "PostgreSQL",
         "Docker",
         "CI/CD",
