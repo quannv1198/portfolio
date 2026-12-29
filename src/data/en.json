@@ -1,0 +1,270 @@
+{
+  "profile": {
+    "name": "Nguyen Van Quan",
+    "role": "Full Stack Developer",
+    "tagline": "8+ years building web & mobile products with React, React Native and Node.js — from crypto & fintech to wellness and edtech.",
+    "location": "Hanoi, Vietnam",
+    "email": "quannv1198@gmail.com",
+    "phone": "+84 344 893 268",
+    "website": "https://quannv1198.github.io/portfolio",
+    "github": "https://github.com/quannv1198",
+    "linkedin": null
+  },
+  "about": {
+    "paragraphs": [
+      "Full Stack Developer with 8+ years of experience shipping production web and mobile applications. Specialized in the React ecosystem — ReactJS for web and React Native for cross-platform mobile — with a solid backend foundation in NodeJS/NestJS and RESTful API design.",
+      "Experienced across the full development lifecycle: requirement analysis, system and database design, UI implementation, backend integration, unit testing, and deployment with Docker/CI/CD on AWS and Cloudflare. Equally effective in Agile/Scrum teams of 6–10 people and working independently on a product end to end."
+    ],
+    "highlights": [
+      {
+        "label": "Experience",
+        "value": "8+ years"
+      },
+      {
+        "label": "Position",
+        "value": "Full Stack Developer"
+      },
+      {
+        "label": "Focus",
+        "value": "Web & Mobile (React)"
+      },
+      {
+        "label": "Languages",
+        "value": "Vietnamese, English"
+      }
+    ]
+  },
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        "ReactJS",
+        "React Native",
+        "NextJS",
+        "Three.js",
+        "TypeScript",
+        "JavaScript/ES6",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        "NodeJS",
+        "NestJS",
+        "Hono",
+        "Express",
+        "Socket.IO",
+        "RESTful API design"
+      ]
+    },
+    {
+      "title": "Database & Cloud",
+      "skills": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Cloudflare Workers",
+        "Firebase"
+      ]
+    },
+    {
+      "title": "DevOps & Tools",
+      "skills": [
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Git",
+        "Jira",
+        "Agile/Scrum",
+        "Unit Testing"
+      ]
+    },
+    {
+      "title": "AI",
+      "skills": [
+        "LLM integration",
+        "TTS (Text-to-Speech)",
+        "Speech-to-Text"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Sotatek",
+      "role": "Full Stack Developer",
+      "period": "May 2020 — Present",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Owned end-to-end development of multiple client products across fintech, crypto, wellness and edtech, primarily using ReactJS, React Native and NodeJS.",
+        "Designed and implemented RESTful APIs with NodeJS/NestJS, built PostgreSQL/MongoDB schemas and integrated backend services.",
+        "Set up Docker, CI/CD and AWS deployment pipelines; wrote unit tests to keep releases stable.",
+        "Collaborated in Agile/Scrum: studied requirements, estimated tasks and delivered features sprint by sprint."
+      ]
+    },
+    {
+      "company": "Tam Dong Tam JSC",
+      "role": "Full Stack Developer",
+      "period": "Mar 2019 — Feb 2020",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Built responsive single-page applications with ReactJS, styled with HTML5/CSS3/SCSS.",
+        "Developed backend services and RESTful web APIs consumed by web and mobile clients."
+      ]
+    },
+    {
+      "company": "Light Solutions",
+      "role": "Full Stack Developer",
+      "period": "Mar 2018 — Feb 2019",
+      "location": "Hanoi, Vietnam",
+      "points": [
+        "Developed web applications with PHP and JavaScript, participating in the full development lifecycle from requirements to deployment.",
+        "Designed and optimized web page layouts with HTML5/CSS3 for cross-browser compatibility."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "MediConnect — Patient–Doctor Connection Platform",
+      "description": "Healthcare app connecting three sides: patients — doctors/nurses — hospitals. Doctors link with hospitals and showcase their profile (experience, certificates). Patients post booking requests that doctors accept; includes hospital search, doctor profiles and patient health records before consultations. Role: Full Stack Developer.",
+      "tech": [
+        "React Native",
+        "NestJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null,
+      "company": "Sotatek"
+    },
+    {
+      "name": "QPARTNER — QCELLS Partner Platform",
+      "description": "Partner platform for QCELLS: allows partner companies to accumulate bonus points from solar panel purchases, and helps QCELLS list and sell products to its partners. Team of 8, as React Native & NodeJS Developer: built the backend with NodeJS and Java, the frontend with React and React Native, and deployed on AWS and Heroku.",
+      "tech": [
+        "React",
+        "React Native",
+        "NodeJS",
+        "Java",
+        "PostgreSQL",
+        "AWS",
+        "Heroku"
+      ],
+      "link": null,
+      "company": "Sotatek"
+    },
+    {
+      "name": "Libertify — AI Risk Management",
+      "description": "Crypto investment and portfolio management app that uses AI to minimize investment risks. Team of 10, as React Native Developer: implemented the mobile UI, core features with RESTful APIs, and unit testing. Backend built with NodeJS and PostgreSQL, deployed on AWS with Docker and CI/CD.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "link": null,
+      "company": "Sotatek"
+    },
+    {
+      "name": "Pacer — The Wellness Super App",
+      "description": "Wellness companion app that helps users build healthy habits through a gamified ecosystem. Team of 8, as React Native Developer: built the cross-platform UI, integrated RESTful APIs and wrote unit tests. Backend built with NodeJS and PostgreSQL on AWS.",
+      "tech": [
+        "React Native",
+        "NodeJS",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ],
+      "link": null,
+      "company": "Sotatek"
+    },
+    {
+      "name": "HairStylish — Hair Stylist Booking App",
+      "description": "App connecting users with hair stylists: book haircuts and styling consultations, or chat directly with stylists at salons. Role: React Native Developer on the team — built the mobile app.",
+      "tech": [
+        "React Native",
+        "Laravel",
+        "MySQL",
+        "Firebase",
+        "AWS"
+      ],
+      "link": null,
+      "company": "Sotatek"
+    },
+    {
+      "name": "Medlink — Pharmacy Management System",
+      "company": "Tam Dong Tam JSC",
+      "description": "Comprehensive management system for pharmacies: manage pharmacy profiles, medicine catalogs and real-time inventory. Supports purchasing from suppliers, creating and tracking sales orders, plus statistics and reporting — revenue, profit and consumption trends to help pharmacy owners make business decisions. Role: Frontend Developer (React) — built the web UI, management modules and statistics charts.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "Ant Design",
+        "RESTful API"
+      ],
+      "link": null
+    }
+  ],
+  "personalProjects": [
+    {
+      "name": "DreamLand Cozy Farm — Online Farming Game",
+      "description": "A farming game where players build their farm and play together, 5,000+ downloads on Google Play. Players enter a shared 3D world in real time — planting, fishing, trading, adding friends and chatting live. The biggest challenge was keeping multiple players' actions in sync in a 3D world; solved with a realtime server architecture (Socket.IO) and server-side game logic to prevent cheating.",
+      "tech": [
+        "React",
+        "Three.js",
+        "Socket.IO",
+        "NodeJS",
+        "MongoDB",
+        "Firebase",
+        "React Native"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.playdreamland.net"
+    },
+    {
+      "name": "FireBox — AI Video Studio",
+      "description": "An app that turns a single sentence into a finished video: the user types an idea, and AI writes the script, adds a natural voice-over, generates synced subtitles and exports a vertical 9:16 video ready for TikTok/Shorts. The entire AI pipeline (script → voice → subtitles → video rendering) was built from scratch, plus a mini-TikTok community: browse, like and report videos, and a credit system to create them. Published on Google Play.",
+      "tech": [
+        "React",
+        "React Native",
+        "Cloudflare",
+        "AI (LLM, TTS, STT)",
+        "Video rendering"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.outbox.firebox"
+    }
+  ],
+  "education": [
+    {
+      "school": "T3H System Technology",
+      "degree": "Android Developer (9/10) — PHP Developer (7.5/10)",
+      "period": "",
+      "detail": "Professional training programs in mobile (Android) and web (PHP) development."
+    }
+  ],
+  "contact": {
+    "heading": "Contact",
+    "message": "I'm always open to discussing new opportunities and interesting projects. Feel free to reach out!",
+    "labels": {
+      "email": "Email",
+      "phone": "Phone",
+      "website": "Website",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "ui": {
+    "nav": {
+      "about": "About",
+      "skills": "Skills",
+      "experience": "Experience",
+      "projects": "Projects",
+      "personalProjects": "Personal Projects",
+      "education": "Education",
+      "contact": "Contact"
+    },
+    "exportPdf": "Export PDF",
+    "personalProjectsNote": "Personal products developed and published on Google Play."
+  }
+}
